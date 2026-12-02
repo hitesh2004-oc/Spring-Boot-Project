@@ -18,17 +18,14 @@ public class StudentService {
 
     // Add Student
     public Student addStudent(Student std) {
-
         return sr.save(std);
     }
 
     // Delete Student
     public void deleteStudent(Integer id) {
-
         if(!sr.existsById(id)) {
         	throw new IllegalArgumentException("Student does not exist " + id);
         }
-
         sr.deleteById(id);
     }
 
@@ -40,7 +37,6 @@ public class StudentService {
 
     // Get Student By Id
     public Optional<Student> getStudentById(Integer id) {
-
         return sr.findById(id);
     }
 
@@ -51,7 +47,6 @@ public class StudentService {
 
         s.setName(as.getName());
         s.setCity(as.getCity());
-
         return sr.save(s);
     }
 
@@ -63,7 +58,6 @@ public class StudentService {
         update.forEach((field, value) -> {
 
             switch(field) {
-
                 case "name":
                     s.setName((String) value);
                     break;
