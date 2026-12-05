@@ -10,10 +10,7 @@ import lombok.NoArgsConstructor;
 public class AddEmployee {
 
     private String name;
-
     private String department;
-
     private Double salary;
-
     private String city;
 }
